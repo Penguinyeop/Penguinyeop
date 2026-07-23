@@ -2,7 +2,8 @@
 
 ### Experience
 
-- [4GRIT](https://www.beusable.net/ko) CX Manager (2025. 05 - NOW)
+- [SK TELECOM](https://www.sktelecom.com/) 에이닷사업담당 에이닷서비스운영 (2026. 07 - NOW)
+- [4GRIT](https://www.beusable.net/ko) CX Manager (2025. 05 - 2026. 07)
 - [WISEnut](https://www.wisenut.com/) Product Manager (2023. 01 - 2024.09)
 
 ![Email](https://img.shields.io/badge/mr.penguin1930@gmail.com-green?logo=messenger&logoColor=fff)
